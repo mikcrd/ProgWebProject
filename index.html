@@ -35,7 +35,10 @@ and open the template in the editor.
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="" crossorigin="anonymous"> 
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
     
-
+        <!-- Swiper CSS for carousel -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+    
+    
     </head>
     <body>
         
@@ -111,138 +114,103 @@ and open the template in the editor.
 
         <!-- Carousel New Arrivals -->
         <section class="new-arrivals" id="home">
-            <div class="caroucontainer">
-                <div id="newArrivalsCarousel" class="carousel slide" data-bs-ride="carousel">
-                    <div class="carousel-inner">
+            
+            <h2 class="section-title">New Arrivals</h2>
 
-                        <div class="carousel-item">
+            <div class="carousel-container swiper" id="newArrivalsCarousel">
+                
+                <div class="card-list swiper-wrapper">
 
-                            <article class="product-card">
-                                <div class="product-image">
-                                    <img src="./assets/images/arrivals-02.jpg" alt="Propolis Light Ampoule">
-                                </div>
-                                <div class="product-content">
-                                    <div class="product-name">Propolis Light Ampoule</div>
-                                    <div class="product-brand">Brand 1</div>
-                                    <div class="product-bottom">
-                                        <div class="product-price">25$</div>
-                                        <div class="product-rating">
-                                            <i class="bi bi-star-fill"></i>
-                                            <span class="number-rating">4.7</span>
-                                        </div>
+                    <article class="product-card swiper-slide">
+                        <div class="card-inner">
+                            <div class="product-image">
+                                <img src="./assets/images/arrivals-02.jpg" alt="Propolis Light Ampoule">
+                            </div>
+                            <div class="product-content">
+                                <div class="product-name">Propolis Light Ampoule</div>
+                                <div class="product-brand">Brand 1</div>
+                                <div class="product-bottom">
+                                    <div class="product-price">25$</div>
+                                    <div class="product-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <span class="number-rating">4.7</span>
                                     </div>
                                 </div>
-                            </article>
-
-                            <article class="product-card">
-                                <div class="product-image">
-                                    <img src="./assets/images/arrivals-03.jpg" alt="AHA/BHA 7 Toner">
-                                </div>
-                                <div class="product-content">
-                                    <div class="product-name">AHA/BHA 7 Toner</div>
-                                    <div class="product-brand">Brand 2</div>
-                                    <div class="product-bottom">
-                                        <div class="product-price">38$</div>
-                                        <div class="product-rating">
-                                            <i class="bi bi-star-fill"></i>
-                                            <span class="number-rating">4.7</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </article>
-
-                            <article class="product-card">
-                                <div class="product-image">
-                                    <img src="./assets/images/arrivals-01.jpg" alt="Advanced Snail 92">
-                                </div>
-                                <div class="product-content">
-                                    <div class="product-name">Advanced Snail 92</div>
-                                    <div class="product-brand">Brand 3</div>
-                                    <div class="product-bottom">
-                                        <div class="product-price">28$</div>
-                                        <div class="product-rating">
-                                            <i class="bi bi-star-fill"></i>
-                                            <span class="number-rating">4.7</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </article>
-
-                            <article class="product-card">
-                                <div class="product-image">
-                                    <img src="./assets/images/arrivals-05.jpg" alt="Retinol Cream">
-                                </div>
-                                <div class="product-content">
-                                    <div class="product-name">Retinol Cream</div>
-                                    <div class="product-brand">Brand 4</div>
-                                    <div class="product-bottom">
-                                        <div class="product-price">40$</div>
-                                        <div class="product-rating">
-                                            <i class="bi bi-star-fill"></i>
-                                            <span class="number-rating">4.7</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </article>
-
+                            </div>
                         </div>
+                    </article>
 
-                        <!-- <div class="carousel-item">
-
-                            <article class="product-card">
-                                <figure class="product-image">
-                                    <img src="./assets/images/arrivals-01.jpg" alt="New Arrivals 1">
-                                </figure>
-
-                                <div class="product-icons">
-                                    <button class="product-icon-btn" aria-label="add to wishlist">
-                                        <i class="bi bi-heart"></i>
-                                    </button>
-                                    
-                                    <button class="product-icon-btn" aria-label="add to cart">
-                                        <i class="bi bi-bag-plus"></i>
-                                    </button>
+                    <article class="product-card swiper-slide">
+                        <div class="card-inner">
+                            <div class="product-image">
+                                <img src="./assets/images/arrivals-03.jpg" alt="AHA/BHA 7 Toner">
+                            </div>
+                            <div class="product-content">
+                                <div class="product-name">AHA/BHA 7 Toner</div>
+                                <div class="product-brand">Brand 2</div>
+                                <div class="product-bottom">
+                                    <div class="product-price">38$</div>
+                                    <div class="product-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <span class="number-rating">4.7</span>
+                                    </div>
                                 </div>
-
-                                <div class="product-name">
-                                    <p>Name 1</p>
-                                </div>
-                                <div class="product-brand">
-                                    <p>Brand 1</p>
-                                </div>
-                                <div class="product-price">
-                                    <p>€29.99</p>
-                                </div>
-
-                                <div class="product-rating">
-                                    <i class="bi bi-star-fill"></i>
-                                    <span class="number-rating">4.7</span>
-                                </div>
-                            </article>
-
-                        </div> -->
-
-                        <!-- <div class="carousel-item">
-                            <img src="./assets/images/arrivals-2.jpg" class="d-block w-100" alt="New Arrivals 2">
+                            </div>
                         </div>
+                    </article>
 
-                        <div class="carousel-item">
-                            <img src="./assets/images/arrivals-03.jpg" class="d-block w-100" alt="New Arrivals 3">
-                        </div> -->
+                    <article class="product-card swiper-slide">
+                        <div class="card-inner">
+                            <div class="product-image">
+                                <img src="./assets/images/arrivals-01.jpg" alt="Advanced Snail 92">
+                            </div>
+                            <div class="product-content">
+                                <div class="product-name">Advanced Snail 92</div>
+                                <div class="product-brand">Brand 3</div>
+                                <div class="product-bottom">
+                                    <div class="product-price">28$</div>
+                                    <div class="product-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <span class="number-rating">4.7</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
 
-                    </div>
-
-                    <button class="carousel-control-prev" type="button" data-bs-target="#newArrivalsCarousel" data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
-                    </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#newArrivalsCarousel" data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
-                    </button>
+                    <article class="product-card swiper-slide">
+                        <div class="card-inner">
+                            <div class="product-image">
+                                <img src="./assets/images/arrivals-05.jpg" alt="Retinol Cream">
+                            </div>
+                            <div class="product-content">
+                                <div class="product-name">Retinol Cream</div>
+                                <div class="product-brand">Brand 4</div>
+                                <div class="product-bottom">
+                                    <div class="product-price">40$</div>
+                                    <div class="product-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <span class="number-rating">4.7</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
 
                 </div>
+
+                <!-- If we need pagination -->
+                <div class="swiper-pagination"></div>
+
+                <!-- If we need navigation buttons -->
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+
+                <!-- If we need scrollbar -->
+                <div class="swiper-scrollbar"></div>
+
             </div>
+
         </section>
 
         <!-- Mobile navbar -->
@@ -277,6 +245,9 @@ and open the template in the editor.
         <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script> -->
 
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="" crossorigin="anonymous"></script>
+
+        <!-- Swiper JS for carousel -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 
     </body>
 </html>
